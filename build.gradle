@@ -193,8 +193,8 @@ tasks.named('jar', Jar).configure {
 
 publishing {
     publications {
-        register('mavenJava', MavenPublication) {
-            artifact jar
+        mavenJava(MavenPublication) {
+            from components.java
         }
     }
     repositories {
@@ -202,8 +202,12 @@ publishing {
             url "file://${project.projectDir}/mcmodsrepo"
         }
     }
+
+
+
 }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
 }
+
