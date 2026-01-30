@@ -9,6 +9,7 @@
     "storyfate_particles:rovno",
     "storyfate_particles:ball_particle",
     "storyfate_particles:solar_strike_particle",
-    "storyfate_particles:solar_strike_particle_small"
+    "storyfate_particles:solar_strike_particle_small",
+    "storyfate_particles:kapla"
   ]
 }
