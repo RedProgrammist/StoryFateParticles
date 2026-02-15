@@ -52,7 +52,7 @@ public class Pervij<T extends ColorOptionsBase> extends TextureSheetParticle {
 
       this.friction = 0;
       this.gravity = 0;
-      this.hasPhysics = false;
+
 
       this.sprites = p_172102_;
       this.xd = p_172098_;
@@ -63,6 +63,7 @@ public class Pervij<T extends ColorOptionsBase> extends TextureSheetParticle {
       skz = p_172100_;
 
       JsonObject alles = JsonParser.parseString((p_172101_.alles)).getAsJsonObject();
+      this.hasPhysics = Basa.rgbool(alles, "fiz", false);
       this.rCol = Basa.rg(alles, "r", 1);
       this.gCol = Basa.rg(alles, "g", 1);
       this.bCol = Basa.rg(alles, "b", 1);

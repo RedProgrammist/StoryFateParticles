@@ -237,6 +237,13 @@ public class Basa {
         if(root.has(name)) return root.get(name).getAsFloat();
         return def;
     }
+    public static boolean rgbool(JsonObject root, String name, boolean def){
+        if(root.has(name)) return root.get(name).getAsBoolean();
+        return def;
+    }
+    public static boolean rgbool(JsonObject root, String name){
+        return rgbool(root, name, false);
+    }
     public static int rgint(JsonObject root, String name){
         return rgint(root, name, 0);
     }
