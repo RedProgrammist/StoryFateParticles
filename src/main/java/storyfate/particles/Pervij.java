@@ -63,6 +63,7 @@ public class Pervij<T extends ColorOptionsBase> extends TextureSheetParticle {
       skz = p_172100_;
 
       JsonObject alles = JsonParser.parseString((p_172101_.alles)).getAsJsonObject();
+      //znak
       this.hasPhysics = Basa.rgbool(alles, "fiz", false);
       this.rCol = Basa.rg(alles, "r", 1);
       this.gCol = Basa.rg(alles, "g", 1);
