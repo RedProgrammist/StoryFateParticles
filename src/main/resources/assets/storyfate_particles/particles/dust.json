@@ -1,0 +1,15 @@
+{
+  "textures": [
+    "storyfate_particles:dust",
+    "storyfate_particles:fps",
+    "storyfate_particles:fps_oblaka",
+    "storyfate_particles:obrez",
+    "storyfate_particles:likovanie",
+    "storyfate_particles:popitka6",
+    "storyfate_particles:rovno",
+    "storyfate_particles:ball_particle",
+    "storyfate_particles:solar_strike_particle",
+    "storyfate_particles:solar_strike_particle_small",
+    "storyfate_particles:kapla"
+  ]
+}
